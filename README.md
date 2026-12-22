@@ -16,8 +16,6 @@ I build **secure APIs, responsive interfaces, and scalable database-driven web a
 I'm **Pragadeeshwaran**, a developer passionate about building real-world software solutions.
 
 My expertise includes:
-
-- Backend development using **Java Spring Boot and Node.js**
 - Building responsive interfaces using **React**
 - Creating secure **REST APIs**
 - Database management with **MySQL and MongoDB**
@@ -91,10 +89,6 @@ Mendix • HTML • CSS • JavaScript
 
 ### 🍽 Restaurant Booking UI
 Designed a modern mobile food application interface focusing on user experience.
-
-**Tech Stack**
-
-Figma • UI Design • UX Design
 
 ---
 
