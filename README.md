@@ -1,59 +1,51 @@
 
-<!-- HEADER -->
+<!-- ANIMATED BANNER -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:512BD4,100:DD0031&height=230&section=header&text=Pragadeeshwaran%20R&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=.NET%20Full-Stack%20Developer&descAlignY=58&descSize=22"/>
+<img width="100%" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=.NET+Full-Stack+Developer;Angular+%7C+ASP.NET+Core+%7C+SQL+Server;Building+Secure+REST+APIs;Passionate+Software+Developer;Learn+%7C+Code+%7C+Innovate"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&fontColor=9F7AEA&text=PRAGADEESHWARAN%20R&height=100&fontSize=40&animation=fadeIn"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&lines=.NET+Full-Stack+Developer;Angular+%7C+ASP.NET+Core+%7C+SQL+Server;Turning+Ideas+Into+Applications;Code.+Create.+Innovate."/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Open_to_Work-2EA44F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/.NET_Developer-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/OPEN_TO_WORK-00C853?style=for-the-badge"/>
 <img src="https://komarev.com/ghpvc/?username=Pragadeesh-777&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS"/>
+
+<br/><br/>
+
+<a href="mailto:pragadeeshwaran912005@gmail.com">
+<img src="https://img.shields.io/badge/GMAIL-181717?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+</a>
+
+<a href="https://github.com/Pragadeesh-777">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ⚡ About Me
 
-<img align="right" width="280" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif"/>
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-I'm **Pragadeeshwaran R**, an Information Technology student and aspiring **.NET Full-Stack Developer** passionate about developing secure, scalable and maintainable software applications.
-
+- 👨‍💻 Aspiring .NET Full-Stack Developer
 - 🎓 B.Tech Information Technology
-- 💻 .NET Full-Stack Development
-- 🎨 Frontend development using Angular
-- ⚙️ Backend development using ASP.NET Core Web API
-- 🗄️ Database management using SQL Server
-- 🔐 Authentication and Authorization
-- 🏗️ Software Architecture and Design Patterns
-- 🤖 AI and Emerging Technologies
+- 🚀 Building modern web applications
+- 💻 Working with Angular and ASP.NET Core
+- 🗄️ SQL Server and Entity Framework Core
+- 🤖 Interested in AI and emerging technologies
+- 🇯🇵 JLPT N4 Certified
+- 📍 Tamil Nadu, India
 
 <br clear="both"/>
 
 ---
 
-## 🎯 Primary Technology Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=angular,ts,cs,dotnet&theme=dark"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-<img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-
-</div>
-
----
-
-## 🛠️ Technical Skills
+## 💻 Tech Stack
 
 <div align="center">
 
@@ -67,61 +59,27 @@ I'm **Pragadeeshwaran R**, an Information Technology student and aspiring **.NET
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=dotnet,cs&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=dotnet,cs,spring,nodejs,express&theme=dark"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://img.shields.io/badge/ASP.NET_Core_Web_API-512BD4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square"/>
-<img src="https://img.shields.io/badge/ADO.NET-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/LINQ-512BD4?style=flat-square"/>
-<img src="https://img.shields.io/badge/REST_API-009688?style=flat-square"/>
+<img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
 
-### Database Technologies
+### Databases
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase&theme=dark"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge"/>
 
-### Development Tools
+### Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,postman,figma,npm&theme=dark"/>
 
 </div>
-
----
-
-## 🏗️ Software Engineering Concepts
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/OOP-0078D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SOLID_Principles-512BD4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Dependency_Injection-238636?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Repository_Pattern-DB6D28?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Layered_Architecture-8250DF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JWT_Authentication-000000?style=for-the-badge&logo=jsonwebtokens"/>
-<img src="https://img.shields.io/badge/SDLC-0078D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agile-009688?style=for-the-badge"/>
-
-</div>
-
----
-
-## ⚡ Full-Stack Application Architecture
-
-```mermaid
-flowchart TD
-    A["Angular Frontend"] --> B["ASP.NET Core Web API"]
-    B --> C["Authentication & Authorization"]
-    C --> D["Controller Layer"]
-    D --> E["Service Layer"]
-    E --> F["Repository / Data Access Layer"]
-    F --> G["Entity Framework Core"]
-    G --> H[("SQL Server")]
-```
 
 ---
 
@@ -131,46 +89,25 @@ flowchart TD
 <tr>
 <td width="50%" valign="top">
 
-<h3>🎓 AI-Powered Placement Management System</h3>
+<h3>🎓 AI Placement Management</h3>
 
-A placement management platform designed to automate student placement and recruitment activities.
+A smart placement management platform for students and placement officers.
 
-<b>Features</b>
-
-<ul>
-<li>Role-based dashboards</li>
-<li>Student management</li>
-<li>Job and company management</li>
-<li>Authentication and authorization</li>
-</ul>
-
-<b>Planned / Current Stack</b>
-
-<br/><br/>
+<br/>
 
 <img src="https://skillicons.dev/icons?i=angular,dotnet,cs,ts"/>
 
 </td>
+
 <td width="50%" valign="top">
 
-<h3>🔐 Secure Authentication API</h3>
+<h3>🌾 AgriCare AI</h3>
 
-A backend application focused on secure authentication and user management.
+AI-powered crop yield prediction and plant disease detection platform.
 
-<b>Key Concepts</b>
+<br/>
 
-<ul>
-<li>JWT Authentication</li>
-<li>Password Hashing</li>
-<li>Token Validation</li>
-<li>Session Management</li>
-</ul>
-
-<b>Tech Stack</b>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet"/>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,firebase"/>
 
 </td>
 </tr>
@@ -178,30 +115,23 @@ A backend application focused on secure authentication and user management.
 <tr>
 <td width="50%" valign="top">
 
-<h3>🌾 AgriCare – AI Smart Farming</h3>
+<h3>🔐 Authentication API</h3>
 
-An AI-powered agricultural platform designed to support intelligent farming decisions.
+Secure user authentication and authorization using ASP.NET Core.
 
-<ul>
-<li>Crop yield prediction</li>
-<li>Plant disease detection</li>
-<li>Weather information</li>
-<li>Machine learning</li>
-</ul>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet"/>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>💳 Java Banking Application</h3>
 
-A database-driven banking management system.
+Database-driven banking and customer account management system.
 
-<ul>
-<li>Customer management</li>
-<li>Account operations</li>
-<li>Financial transactions</li>
-<li>Database connectivity</li>
-</ul>
+<br/>
 
 <img src="https://skillicons.dev/icons?i=java,mysql"/>
 
@@ -211,17 +141,15 @@ A database-driven banking management system.
 
 ---
 
-## 🏆 Achievements & Certifications
+## 🏆 Achievements
 
-| Achievement | Recognition |
-|---|---|
-| 🥇 Code War Competition | First Prize – Park College of Engineering |
-| 🥈 Code Debugging | Second Prize – Kavery College |
-| 🏆 Smart India Hackathon 2025 | Shortlisted Team |
-| 🎓 NPTEL | Certified Learner |
-| 📜 JLPT N4 | Japanese Language Proficiency |
-| 🏅 IEEE | Student Member – Madras Section |
-| ⚽ Football | Inter-College Tournament Medalist |
+- 🥇 Code War Competition – First Prize
+- 🥈 Code Debugging Competition – Second Prize
+- 🏆 Smart India Hackathon 2025 – Shortlisted Team
+- 🎓 NPTEL Certified
+- 🇯🇵 JLPT N4 Certified
+- 🏅 IEEE Student Member
+- ⚽ Inter-College Football Medalist
 
 ---
 
@@ -229,13 +157,13 @@ A database-driven banking management system.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pragadeesh-777&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pragadeesh-777&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=Pragadeesh-777&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=Pragadeesh-777&theme=tokyonight&hide_border=true&background=0D1117"/>
 
 <br/><br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pragadeesh-777&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pragadeesh-777&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
 
 </div>
 
@@ -245,34 +173,32 @@ A database-driven banking management system.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pragadeesh-777&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pragadeesh-777&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=ffffff&area=true&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## 🐍 Contribution Animation
 
 <div align="center">
 
-<a href="mailto:pragadeeshwaran912005@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Pragadeesh-777">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-📍 Tamil Nadu, India
-
-### 💡 Learn. Build. Innovate.
-
-*"Building software that solves real-world problems."*
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Let's+build+something+amazing!"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pragadeesh-777/Pragadeesh-777/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pragadeesh-777/Pragadeesh-777/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Pragadeesh-777/Pragadeesh-777/output/github-contribution-grid-snake.svg"/>
+</picture>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:512BD4,100:DD0031&height=120&section=footer"/>
+---
+
+<div align="center">
+
+### 💜 Thanks for visiting my profile!
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Keep+Learning;Keep+Building;Keep+Innovating;Let's+Connect!"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:512BD4,100:8B5CF6&height=120&section=footer"/>
+
+</div>
